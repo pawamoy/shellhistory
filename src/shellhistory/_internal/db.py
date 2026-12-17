@@ -143,7 +143,7 @@ class History(Base):
         """Kept as a derived value: it is exactly stop - start, so storing it wasted a column."""
         if self.start is None or self.stop is None:
             return None
-        return self.stop - self.start  # ty: ignore[invalid-return-type]
+        return self.stop - self.start  # ty: ignore[invalid-explicit-return]
 
     def __repr__(self):
         return f"<History(path='{self.path}', cmd='{self.cmd}')>"
