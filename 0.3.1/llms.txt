@@ -1,0 +1,11 @@
+# Shell History
+
+> Visualize your usage of Bash/Zsh through a web app thanks to Flask and Highcharts!
+
+## Usage
+
+- [Overview](<https://pawamoy.github.io/shellhistory/0.3.1/index.md>)
+
+## API
+
+- [API reference](<https://pawamoy.github.io/shellhistory/0.3.1/reference/api/index.md>)
