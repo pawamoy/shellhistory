@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [0.3.1](https://github.com/pawamoy/shell-history/releases/tag/0.3.1) - 2026-12-21
+
+<small>[Compare with 0.3.0](https://github.com/pawamoy/shell-history/compare/0.3.0...0.3.1)</small>
+
+### Build
+
+- Update sqlalchemy version ([aedcb21](https://github.com/pawamoy/shell-history/commit/aedcb21901a6199c0b300aebcaed01dc00b627df) by Timothée Mazzucotelli).
+
 ## [0.3.0](https://github.com/pawamoy/shell-history/releases/tag/0.3.0) - 2026-10-06
 
 <small>[Compare with 0.2.4](https://github.com/pawamoy/shell-history/compare/0.2.4...0.3.0)</small>
